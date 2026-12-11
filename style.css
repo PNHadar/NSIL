@@ -504,6 +504,48 @@
     font-size: var(--text-xs);
   }
 
+  .btn--hero-featured {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    min-block-size: 4rem;
+    padding: 0.9rem 1.65rem;
+    border-radius: var(--radius-lg);
+    font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem);
+    font-weight: 700;
+    box-shadow:
+      0 10px 26px -4px rgba(0, 58, 150, 0.45),
+      0 0 0 3px rgba(1, 130, 142, 0.18);
+  }
+
+  .btn--hero-featured__main {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .btn--hero-featured__sub {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    padding: 0.16rem 0.6rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .hero__cta-secondary-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    inline-size: 100%;
+  }
+
   .theme-toggle-btn {
     display: inline-flex;
     align-items: center;

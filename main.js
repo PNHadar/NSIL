@@ -145,7 +145,7 @@ if (searchInput) {
 }
 
 // 5. Audience-Specific Inquiry / Engagement Modal + Live Email Compose Links
-const RECIPIENT_EMAILS = 'scash@mgh.harvard.edu,phadar@mgh.harvard.edu';
+const RECIPIENT_EMAILS = 'mghnsilaunchpad@mgb.org';
 const inquiryDialog = document.getElementById('modal-engage');
 const inquiryTrackSelect = document.getElementById('inquiry-track');
 const inquiryForm = document.getElementById('launchpad-inquiry-form');
@@ -168,7 +168,7 @@ function buildEmailParts() {
     : `[MGB NSI Launchpad] ${track}`;
 
   const lines = [
-    'Dear Dr. Cash and Dr. Hadar,',
+    'Dear MGB NSI Launchpad Team,',
     '',
     `I am reaching out regarding the MGB NSI Launchpad (${track}).`,
     '',
@@ -239,22 +239,22 @@ if (mailtoLink && inquiryFeedback) {
     syncInquiryEmailLinks();
     inquiryFeedback.hidden = false;
     inquiryFeedback.textContent =
-      'Opening your default email app addressed to scash@mgh.harvard.edu & phadar@mgh.harvard.edu. (Using browser webmail instead? Click "Open in MGB / Outlook Web" or "Open in Gmail" above.)';
+      'Opening your default email app addressed to mghnsilaunchpad@mgb.org. (Using browser webmail instead? Click "Open in MGB / Outlook Web" or "Open in Gmail" above.)';
   });
 }
 
 if (copyBtn && inquiryFeedback) {
   copyBtn.addEventListener('click', async () => {
     const { subjectText, bodyText } = buildEmailParts();
-    const clip = `To: scash@mgh.harvard.edu, phadar@mgh.harvard.edu\nSubject: ${subjectText}\n\n${bodyText}`;
+    const clip = `To: mghnsilaunchpad@mgb.org\nSubject: ${subjectText}\n\n${bodyText}`;
     try {
       await navigator.clipboard.writeText(clip);
       inquiryFeedback.hidden = false;
       inquiryFeedback.textContent =
-        'Copied recipients (scash@mgh.harvard.edu, phadar@mgh.harvard.edu) and draft message to your clipboard!';
+        'Copied recipient (mghnsilaunchpad@mgb.org) and draft message to your clipboard!';
     } catch {
       inquiryFeedback.hidden = false;
-      inquiryFeedback.textContent = 'Recipients: scash@mgh.harvard.edu, phadar@mgh.harvard.edu';
+      inquiryFeedback.textContent = 'Official Email: mghnsilaunchpad@mgb.org';
     }
   });
 }
