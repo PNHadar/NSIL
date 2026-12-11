@@ -8,7 +8,7 @@ An NSI-based commercialization pathway (in close coordination with **MGB Innovat
 
 ## Program Architecture
 
-- **Stage 1 Incubator**: 3–5 teams in the inaugural cohort • ~12 weeks (weekly structured curriculum, Mentor Network access, company-formation guidance, Demo Day, and non-dilutive team prize). Open to any MGB employee with a plausible neuroscience company idea; no prior IP, prototype, or existing company required.
+- **Stage 1 Incubator**: 3–5 teams in the inaugural cohort • ~12 weeks (weekly structured curriculum, Mentor Network access, company-formation guidance, Demo Day, and non-dilutive team prize). Any MGB employee in NSI (Neurology and Neurosurgery) can lead a team with a plausible neuroscience company idea; no prior IP, prototype, or existing company required.
 - **Stage 2 Accelerator**: Up to 3 ventures per cycle • ~6 months of individualized venture support, strategic introductions, Investor Pitch Day, and SAFE-based investment.
 
 ## Program Leadership
